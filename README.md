@@ -4,7 +4,25 @@ A retail analyst needs to filter books by price, compare categories and find tit
 
 **1,000 products** · **50 listing pages** · **50 category labels** · **19 offline tests**
 
+## Excel workbook
+
+### 1. Executive Summary
+
 ![Excel dashboard showing price range, inventory, category mix and rating distribution](docs/screenshots/04_excel_dashboard.png)
+
+### 2. Product Catalogue
+
+The first 14 of 1,000 products, with prices in GBP, stock counts and links back to the source. Select the image to inspect all 11 columns at full size.
+
+![Product Catalogue worksheet showing the first 14 products](docs/screenshots/08_catalogue.png)
+
+### 3. Data Quality
+
+![Data Quality worksheet with pass rates and missing and invalid counts by field](docs/screenshots/05_data_quality_report.png)
+
+### 4. Data Dictionary
+
+![Data Dictionary worksheet with examples, field types and validation rules](docs/screenshots/09_dictionary.png)
 
 ## From a product page to a sortable row
 
@@ -44,7 +62,7 @@ All 1,000 rows passed the structural rules. No required values were missing, no 
 
 **219 titles still need a category review.** The source groups 152 titles under “Default” and 67 under “Add a Comment”. Both labels are present and technically valid. A merchandising analyst would need to classify those books before using the category mix for purchasing decisions. The pipeline preserves the original labels for review.
 
-[Field dictionary](docs/data_dictionary.md) · [Validation results](docs/screenshots/05_data_quality_report.png) · [SQL category counts](docs/screenshots/06_sqlite_query_results.png)
+[Field dictionary](docs/data_dictionary.md) · [SQL category counts](docs/screenshots/06_sqlite_query_results.png)
 
 ## Reproduce the results
 
